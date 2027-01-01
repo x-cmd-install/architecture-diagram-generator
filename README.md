@@ -34,7 +34,7 @@ Total: **574** lines of code across **6** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 7,809 · **Forks**: 597 · **Open issues**: 2 · **Contributors**: 2
+- **Stars**: 7,813 · **Forks**: 597 · **Open issues**: 2 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -44,12 +44,12 @@ Total: **574** lines of code across **6** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 360d | 2026-01-05 | 1 | 0 | 1 | 1 | 1 | 4 |
-| last720d | 2025-01-10 | 2 | 0 | 1 | 1 | 1 | 12 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 360d | 2026-01-06 | 1 | 0 | 1 | 1 | 1 | 4 |
+| last720d | 2025-01-11 | 2 | 0 | 1 | 1 | 1 | 12 |
 
 ## Release assets
 
@@ -66,4 +66,4 @@ Install metadata for architecture-diagram-generator lives in the [x-cmd/install]
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:03:49Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:34:40Z._
